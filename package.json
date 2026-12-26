@@ -1,0 +1,11 @@
+{
+  "name": "card-night-pool",
+  "version": "3.0.0",
+  "private": true,
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node --check server.js",
+    "start": "node server.js"
+  }
+}
